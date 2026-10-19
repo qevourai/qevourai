@@ -3,7 +3,7 @@
 
 ${\color{#C1CAB0}" \space but }{\color{#89BABE} you \space dont \space}{\color{#C1CAB0}seem \space }{\color{#304E89}to \space understand \space ? \space " }$
 
-<img src="https://github.com/user-attachments/assets/fb6106dd-9319-423b-83c1-5224390414ee" width="95%" style="background: transparent;">
+<img src="https://github.com/user-attachments/assets/a720f3b0-fbb1-428a-a654-e7bd0e57fefa" width="95%" style="background: transparent;">
 
 
 
