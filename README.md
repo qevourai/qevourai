@@ -7,7 +7,7 @@ ${\color{#C1CAB0}" \space but }{\color{#89BABE} you \space dont \space}{\color{#
 
 
 
-<img src="https://github.com/user-attachments/assets/6363d6be-d6bc-4fc4-b407-5ca814529a24" width="95%%" style="background: transparent;">
+
 
 
 
@@ -35,6 +35,6 @@ $${\color{#C1CAB0}* \space dark \space}{\color{#304E89}mode \space }{\color{#C1C
 
 ![](https://komarev.com/ghpvc/?username=litteryzu&color=89babe&style=for-the-badge&label=STRIKERS) 
 
-<img src="https://github.com/user-attachments/assets/28df49fe-aa8a-4d5a-aca0-71321bfebef3" width="95%" style="background: transparent;">
+
 
 
